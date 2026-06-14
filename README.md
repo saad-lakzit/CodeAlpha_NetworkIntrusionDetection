@@ -163,7 +163,3 @@ CodeAlpha_NetworkIntrusionDetection/
 
 Projet réalisé par **Saad** dans le cadre du stage CodeAlpha — Cyber Security.
 
-## 🔗 Liens
-
-- LinkedIn : [Lien vers le post du projet]
-- Vidéo de démonstration : [Lien vers la vidéo]
