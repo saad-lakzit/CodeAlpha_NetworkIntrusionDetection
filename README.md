@@ -143,15 +143,12 @@ http://192.168.48.134:5636
 ```
 CodeAlpha_NetworkIntrusionDetection/
 ├── README.md
+├── suricata.yaml
 ├── local.rules
 ├── auto_response.py
+├── fast.log
+├── eve.json
 └── screenshots/
-    ├── ifconfig_ubuntu.png
-    ├── ifconfig_kali.png
-    ├── suricata_test_config.png
-    ├── alerts_fast_log.png
-    ├── auto_response_blocking.png
-    └── evebox_dashboard.png
 ```
 
 ## ✅ Résultats
